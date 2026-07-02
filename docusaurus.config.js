@@ -1,6 +1,6 @@
 // @ts-check
 // TrinityOps canon — Docusaurus v3 config
-// Docs-only mode: trinityops.com serves the body of knowledge directly.
+// Docs-only mode: aitrinityops.com serves the body of knowledge directly.
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -8,7 +8,7 @@ const config = {
   tagline: 'The practical body of knowledge for AI-native engineering',
   favicon: 'img/logo.svg',
 
-  url: 'https://trinityops.com',
+  url: 'https://aitrinityops.com',
   baseUrl: '/',
 
   organizationName: 'initcron-devops', // GitHub org that owns the site repo

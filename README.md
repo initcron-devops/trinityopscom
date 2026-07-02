@@ -1,8 +1,8 @@
-# TrinityOps Canon — trinityops.com
+# TrinityOps Canon — aitrinityops.com
 
 The practical, community-driven body of knowledge for **AI-native engineering**, built with [Docusaurus](https://docusaurus.io) in docs-only mode. The docs *are* the site.
 
-Live: **https://trinityops.com**
+Live: **https://aitrinityops.com**
 
 ## Structure
 
@@ -17,7 +17,7 @@ docusaurus.config.js
 sidebars.js
 src/css/custom.css
 static/
-├── CNAME                      # trinityops.com custom domain
+├── CNAME                      # aitrinityops.com custom domain
 └── img/logo.svg
 .github/workflows/deploy.yml   # build + deploy to GitHub Pages
 files/                         # source/working material — gitignored, not published
@@ -35,7 +35,7 @@ npm run build      # static build into build/
 
 Push to `main`. GitHub Actions builds the site and deploys it to GitHub Pages
 (`.github/workflows/deploy.yml`). The `static/CNAME` file keeps the
-`trinityops.com` custom domain bound on every deploy.
+`aitrinityops.com` custom domain bound on every deploy.
 
 ### Growing the canon
 
